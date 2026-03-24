@@ -1,0 +1,8 @@
+css
+body{font-family: Arial, Helvetica, sans-serif;margin: 0;}
+header{background-color: rgb(87, 2, 95);color: chartreuse;padding: 15px; text-align: center;}
+nav{background-color:greenyellow;padding: 10px;text-align: center;}
+nav a{color: rgb(255, 131, 127);margin:10px; text-decoration:none;}
+nav a:hover{color: rgb(38, 3, 66);}
+section{padding: 20px; background-color:plum;}
+footer{background-color: palevioletred; color:blue;text-align: right;padding: 10px;}
